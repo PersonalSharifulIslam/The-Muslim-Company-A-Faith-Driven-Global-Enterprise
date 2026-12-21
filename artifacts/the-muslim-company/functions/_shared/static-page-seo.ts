@@ -38,9 +38,10 @@ export const STATIC_PAGE_SEO: Record<
       "Shariful Islam is the Founder, Chairman, Managing Director, and CEO of The Muslim Company. A Bangladeshi electrical engineer, entrepreneur, and peace activist born in Jamalpur, Bangladesh, he founded the company in January 2025 to build an ethical, Shariah-compliant global conglomerate rooted in Islamic principles and long-term civilizational impact.",
   },
   "/ceo/Sharifulislam": {
-    title: "Shariful Islam – CEO of The Muslim Company",
+    title: "Founder & CEO — Shariful Islam - The Muslim Company",
     description:
       "Shariful Islam serves as Chief Executive Officer of The Muslim Company, a diversified global conglomerate operating across 20+ sectors. Learn about his background as a Bangladeshi engineer and ethical entrepreneur, his role leading the company's Shariah-compliant operations, and his vision for innovation, ethical leadership, and long-term value creation.",
+    image: "https://www.themuslim.company/shariful-islam-ceo.png",
   },
   "/get-involved": {
     title: "Get Involved — The Muslim Company",

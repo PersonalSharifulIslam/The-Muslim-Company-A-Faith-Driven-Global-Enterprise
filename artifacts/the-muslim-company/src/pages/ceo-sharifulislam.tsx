@@ -104,7 +104,6 @@ const PERSON_SCHEMA = {
     { "@language": "en", "@value": "Shariful Islam" },
     { "@language": "bn", "@value": "শরিফুল ইসলাম" }
   ],
-  "alternateName": "Shariful Islam Naik",
   "givenName": "Shariful",
   "familyName": "Islam",
   "birthDate": "2001",
@@ -296,7 +295,7 @@ export default function CeoSharifulIslamPage() {
   const [isBot] = useState(isCrawlerUA);
   useEffect(() => {
     const url = "https://www.themuslim.company/ceo/Sharifulislam";
-    const title = "Shariful Islam – CEO of The Muslim Company";
+    const title = "Founder & CEO — Shariful Islam - The Muslim Company";
     const description = "Shariful Islam serves as Chief Executive Officer of The Muslim Company, a diversified global conglomerate operating across 20+ sectors. Learn about his background as a Bangladeshi engineer and ethical entrepreneur, his role leading the company's Shariah-compliant operations, and his vision for innovation, ethical leadership, and long-term value creation.";
     const ogDescription = "Shariful Islam serves as CEO of The Muslim Company — a global conglomerate committed to innovation, long-term value creation, and ethical leadership.";
     const twitterDescription = "Chief Executive Officer (CEO) of The Muslim Company.";

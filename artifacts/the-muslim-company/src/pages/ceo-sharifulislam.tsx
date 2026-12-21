@@ -111,7 +111,7 @@ const PERSON_SCHEMA = {
   "nationality": { "@type": "Country", "name": "Bangladesh" },
   "gender": "Male",
   "knowsLanguage": ["Bengali", "English"],
-  "jobTitle": ["Bangladeshi Engineer", "Founder & CEO", "Ethical Visionary"],
+  "jobTitle": ["Founder, Chairman, Managing Director & CEO of The Muslim Company", "Editor of DOSSIER International", "Bangladeshi Engineer, Ethical Visionary, Peace Activist"],
   "disambiguatingDescription": "Shariful Islam, Founder & CEO of The Muslim Company, is a Bangladeshi electrical engineer and entrepreneur born in Jamalpur, Bangladesh. He is a different person from, and should not be confused with, the Bangladeshi cricketer whose name is sometimes spelled 'Shoriful Islam' and sometimes 'Shariful Islam'.",
   "description": [
     { "@language": "en", "@value": "Shariful Islam is a Bangladeshi Engineer, Ethical Visionary, and Entrepreneur. He is the Chief Executive Officer (CEO) of The Muslim Company — a faith-driven global enterprise built on Islamic principles and prophetic values. He is also a Peace Ambassador for the Global Peace Chain (Bangladesh)." },
@@ -122,15 +122,16 @@ const PERSON_SCHEMA = {
     "@type": "ImageObject",
     "url": "https://www.themuslim.company/shariful-islam-ceo.png",
     "width": 1122,
-    "height": 1160,
-    "caption": "Shariful Islam — Founder & CEO, The Muslim Company"
+    "height": 1122,
+    "caption": "Shariful Islam, Founder & CEO of The Muslim Company"
   },
-  "worksFor": {
-    "@type": "Organization",
-    "@id": "https://www.themuslim.company/#organization",
-    "name": "The Muslim Company",
-    "url": "https://www.themuslim.company"
-  },
+  "worksFor": [
+    { "@type": "Organization", "@id": "https://www.themuslim.company/#organization", "name": "The Muslim Company", "url": "https://www.themuslim.company" },
+    { "@type": "Organization", "name": "DOSSIER International", "url": "https://dossier.themuslim.company" },
+    { "@type": "Organization", "name": "Bayt Al-Mal Bank" },
+    { "@type": "Organization", "name": "Zij Platform" },
+    { "@type": "Organization", "name": "The Muslim Company Foundation" }
+  ],
   "alumniOf": {
     "@type": "CollegeOrUniversity",
     "name": "The University of Burdwan",
@@ -173,7 +174,7 @@ const PERSON_SCHEMA = {
     "https://www.openpr.com/news/4523843/the-muslim-company-building-a-faith-driven-global",
     "https://www.openpr.com/news/4563968/shariful-islam-unveils-global-vision-for-the-muslim-company"
   ],
-  "award": "Global Peace Ambassador 2025-2026, Global Peace Chain",
+  "award": "Global Peace Chain Ambassador 2025–2026",
   "memberOf": [
     { "@type": "Organization", "name": "Society of Satellite Professionals International", "alternateName": "SSPI" },
     { "@type": "Organization", "name": "International Association of Engineers", "alternateName": "IAENG" },
@@ -238,7 +239,7 @@ const ORG_SCHEMA = {
     "@type": "Person",
     "@id": "https://www.themuslim.company/ceo/Sharifulislam#person",
     "name": "Shariful Islam",
-    "jobTitle": ["Bangladeshi Engineer", "Founder & CEO", "Ethical Visionary"]
+    "jobTitle": ["Founder, Chairman, Managing Director & CEO of The Muslim Company", "Editor of DOSSIER International", "Bangladeshi Engineer, Ethical Visionary, Peace Activist"]
   },
   "employee": [{
     "@type": "OrganizationRole",
@@ -276,7 +277,7 @@ const ORG_SCHEMA = {
 const PROFILE_PAGE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
-  "name": "Shariful Islam – CEO of The Muslim Company",
+  "name": "Founder & CEO — Shariful Islam - The Muslim Company",
   "description": "Official CEO profile of Shariful Islam, Chief Executive Officer (CEO) of The Muslim Company.",
   "url": "https://www.themuslim.company/ceo/Sharifulislam",
   "datePublished": "2025-01-09T00:00:00+06:00",
@@ -285,10 +286,10 @@ const PROFILE_PAGE_SCHEMA = {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.themuslim.company/" },
-      { "@type": "ListItem", "position": 2, "name": "CEO Profile — Shariful Islam", "item": "https://www.themuslim.company/ceo/Sharifulislam" }
+      { "@type": "ListItem", "position": 2, "name": "Founder & CEO", "item": "https://www.themuslim.company/ceo/Sharifulislam" }
     ]
   },
-  "mainEntity": { "@id": "https://www.themuslim.company/ceo/Sharifulislam#person" }
+  "mainEntity": { "@type": "Person", "@id": "https://www.themuslim.company/ceo/Sharifulislam#person" }
 };
 
 export default function CeoSharifulIslamPage() {

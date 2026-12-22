@@ -89,14 +89,20 @@ export default function FounderPage() {
     "https://www.crunchbase.com/organization/the-muslim-company",
     "https://www.openpr.com/news/4523843/the-muslim-company-building-a-faith-driven-global",
     "https://www.wikidata.org/wiki/Q139929737",
-    "https://mpsouq.com/business/1278"
+    "https://mpsouq.com/business/1278",
+    "https://www.trustpilot.com/review/themuslim.company",
+    "https://directory.gme.network/guest-gme-business-form/the-muslim-company",
+    "https://en.everybodywiki.com/The_Muslim_Company",
+    "https://theorg.com/org/the-muslim-company",
+    "https://github.com/The-Muslim-Company"
   ]
 },
     {"@context": "https://schema.org", "@type": "BreadcrumbList", "name": "Breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.themuslim.company/"}, {"@type": "ListItem", "position": 2, "name": "Founder \u2014 Shariful Islam", "item": "https://www.themuslim.company/founder"}]}, {"@context": "https://schema.org", "@type": "ProfilePage",
         "dateModified": "2026-06-12T00:00:00+06:00", "name": "Shariful Islam \u2014 Founder & CEO", "description": "Shariful Islam is the Founder of The Muslim Company, a faith-driven business group headquartered in Dhaka, Bangladesh. He is a Bangladeshi engineer, ethical visionary and peace activist, and serves as Chairman, Managing Director and CEO of The Muslim Company and Editor of DOSSIER International. The Muslim Company is a diversified global conglomerate built on Islamic principles, ethical leadership, and long-term civilizational impact.", "url": "https://www.themuslim.company/founder", "mainEntity": {"@type": "Person", "name": "Shariful Islam", "description": "Shariful Islam is the Founder of The Muslim Company, a faith-driven business group headquartered in Dhaka, Bangladesh. He is a Bangladeshi engineer, ethical visionary and peace activist, and serves as Chairman, Managing Director and CEO of The Muslim Company and Editor of DOSSIER International.", "jobTitle": ["Founder of The Muslim Company", "Bangladeshi Engineer", "Founder & CEO", "Ethical Visionary"], "disambiguatingDescription": "Shariful Islam, Founder & CEO of The Muslim Company, is a Bangladeshi electrical engineer and entrepreneur born in Jamalpur, Bangladesh. He is a different person from, and should not be confused with, the Bangladeshi cricketer whose name is sometimes spelled 'Shoriful Islam' and sometimes 'Shariful Islam'.", "image": {"@type": "ImageObject", "url": "https://www.themuslim.company/shariful-islam-ceo.png", "width": 1122, "height": 1160, "caption": "Shariful Islam — Founder & CEO, The Muslim Company"}, "worksFor": {"@type": "Organization", "name": "The Muslim Company", "url": "https://www.themuslim.company"}, "nationality": "Bangladeshi", "url": "https://sharifulislam.engineer", "sameAs": ["https://www.google.com/search?kgmid=/g/11n_vfnlwt", "https://g.co/kgs/4n3CijW", "https://profile.google/@personalsharifulislam", "https://sharifulislam.engineer", "http://viaf.org/viaf/503162664557855002426", "https://isni.org/isni/0000000502719745", "https://www.linkedin.com/in/personalsharifulislam", "https://x.com/PersonalSIslam", "https://orcid.org/0000-0002-6634-5090", "https://www.crunchbase.com/person/shariful-islam-4eee", "https://www.imdb.com/name/nm12843320/",
       "https://globalpeacechain.org/team_members/shariful-islam/",
       "https://www.openpr.com/news/4523843/the-muslim-company-building-a-faith-driven-global",
-      "https://www.wikidata.org/wiki/Q140819005"
+      "https://www.wikidata.org/wiki/Q140819005",
+      "https://en.everybodywiki.com/Shariful_Islam"
     ],
     "identifier": {"@type": "PropertyValue", "propertyID": "Google Knowledge Graph ID", "value": "/g/11n_vfnlwt"},
     "award": "Global Peace Ambassador 2025-2026, Global Peace Chain",

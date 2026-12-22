@@ -83,7 +83,8 @@ export default function TMCFoundationPage() {
         "url": "https://www.themuslim.company/the-muslim-company-foundation",
         "parentOrganization": { "@type": "Organization", "name": "The Muslim Company", "url": "https://www.themuslim.company" },
         "areaServed": ["Bangladesh", "India", "Pakistan", "United Arab Emirates", "Nigeria", "Ghana", "Gambia"],
-        "logo": "https://www.themuslim.company/favicon.png"
+        "logo": "https://www.themuslim.company/favicon.png",
+        "sameAs": ["https://ngobase.org/profile/754666"]
       }
     ];
     schemas.forEach(schema => {

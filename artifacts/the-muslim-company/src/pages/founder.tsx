@@ -91,10 +91,11 @@ export default function FounderPage() {
   ]
 },
     {"@context": "https://schema.org", "@type": "BreadcrumbList", "name": "Breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.themuslim.company/"}, {"@type": "ListItem", "position": 2, "name": "Founder \u2014 Shariful Islam", "item": "https://www.themuslim.company/founder"}]}, {"@context": "https://schema.org", "@type": "ProfilePage",
-        "dateModified": "2026-06-12T00:00:00+06:00", "name": "Shariful Islam \u2014 Founder & CEO", "description": "Shariful Islam is the Founder of The Muslim Company — a diversified global conglomerate built on Islamic principles, ethical leadership, and long-term civilizational impact.", "url": "https://www.themuslim.company/founder", "mainEntity": {"@type": "Person", "name": "Shariful Islam", "jobTitle": ["Bangladeshi Engineer", "Founder & CEO", "Ethical Visionary"], "disambiguatingDescription": "Shariful Islam, Founder & CEO of The Muslim Company, is a Bangladeshi electrical engineer and entrepreneur born in Jamalpur, Bangladesh. He is a different person from, and should not be confused with, the Bangladeshi cricketer whose name is sometimes spelled 'Shoriful Islam' and sometimes 'Shariful Islam'.", "image": {"@type": "ImageObject", "url": "https://www.themuslim.company/shariful-islam-ceo.png", "width": 1122, "height": 1160, "caption": "Shariful Islam — Founder & CEO, The Muslim Company"}, "worksFor": {"@type": "Organization", "name": "The Muslim Company", "url": "https://www.themuslim.company"}, "nationality": "Bangladeshi", "url": "https://sharifulislam.engineer", "sameAs": ["https://sharifulislam.engineer", "http://viaf.org/viaf/503162664557855002426", "https://isni.org/isni/0000000502719745", "https://www.linkedin.com/in/personalsharifulislam", "https://x.com/PersonalSIslam", "https://orcid.org/0000-0002-6634-5090", "https://www.crunchbase.com/person/shariful-islam-4eee", "https://www.imdb.com/name/nm12843320/",
+        "dateModified": "2026-06-12T00:00:00+06:00", "name": "Shariful Islam \u2014 Founder & CEO", "description": "Shariful Islam is the Founder of The Muslim Company — a diversified global conglomerate built on Islamic principles, ethical leadership, and long-term civilizational impact.", "url": "https://www.themuslim.company/founder", "mainEntity": {"@type": "Person", "name": "Shariful Islam", "jobTitle": ["Bangladeshi Engineer", "Founder & CEO", "Ethical Visionary"], "disambiguatingDescription": "Shariful Islam, Founder & CEO of The Muslim Company, is a Bangladeshi electrical engineer and entrepreneur born in Jamalpur, Bangladesh. He is a different person from, and should not be confused with, the Bangladeshi cricketer whose name is sometimes spelled 'Shoriful Islam' and sometimes 'Shariful Islam'.", "image": {"@type": "ImageObject", "url": "https://www.themuslim.company/shariful-islam-ceo.png", "width": 1122, "height": 1160, "caption": "Shariful Islam — Founder & CEO, The Muslim Company"}, "worksFor": {"@type": "Organization", "name": "The Muslim Company", "url": "https://www.themuslim.company"}, "nationality": "Bangladeshi", "url": "https://sharifulislam.engineer", "sameAs": ["https://www.google.com/search?kgmid=/g/11n_vfnlwt", "https://g.co/kgs/4n3CijW", "https://profile.google/@personalsharifulislam", "https://sharifulislam.engineer", "http://viaf.org/viaf/503162664557855002426", "https://isni.org/isni/0000000502719745", "https://www.linkedin.com/in/personalsharifulislam", "https://x.com/PersonalSIslam", "https://orcid.org/0000-0002-6634-5090", "https://www.crunchbase.com/person/shariful-islam-4eee", "https://www.imdb.com/name/nm12843320/",
       "https://globalpeacechain.org/team_members/shariful-islam/",
       "https://www.openpr.com/news/4523843/the-muslim-company-building-a-faith-driven-global"
     ],
+    "identifier": {"@type": "PropertyValue", "propertyID": "Google Knowledge Graph ID", "value": "/g/11n_vfnlwt"},
     "award": "Global Peace Ambassador 2025-2026, Global Peace Chain",
     "hasCredential": [
       {
@@ -159,6 +160,14 @@ export default function FounderPage() {
                     <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
                   </svg>
                   View on Google
+                </a>
+                <a
+                  href="https://profile.google/@personalsharifulislam"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 border border-secondary text-secondary hover:bg-secondary hover:text-primary font-sans text-xs font-bold uppercase tracking-widest h-12 px-8 transition-colors mt-3"
+                >
+                  Google Profile
                 </a>
                 <Link href="/ceo/Sharifulislam"
                   className="inline-flex items-center gap-2 border border-secondary text-secondary hover:bg-secondary hover:text-primary font-sans text-xs font-bold uppercase tracking-widest h-12 px-8 transition-colors mt-3"

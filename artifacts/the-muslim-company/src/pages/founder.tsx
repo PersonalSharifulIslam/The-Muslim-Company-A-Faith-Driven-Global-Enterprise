@@ -102,7 +102,8 @@ export default function FounderPage() {
       "https://globalpeacechain.org/team_members/shariful-islam/",
       "https://www.openpr.com/news/4523843/the-muslim-company-building-a-faith-driven-global",
       "https://www.wikidata.org/wiki/Q140819005",
-      "https://en.everybodywiki.com/Shariful_Islam"
+      "https://en.everybodywiki.com/Shariful_Islam",
+      "https://www.f6s.com/member/personalsharifulislam"
     ],
     "identifier": {"@type": "PropertyValue", "propertyID": "Google Knowledge Graph ID", "value": "/g/11n_vfnlwt"},
     "award": "Global Peace Ambassador 2025-2026, Global Peace Chain",

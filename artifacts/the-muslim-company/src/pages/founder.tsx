@@ -88,7 +88,8 @@ export default function FounderPage() {
     "https://x.com/officialtmchq",
     "https://www.crunchbase.com/organization/the-muslim-company",
     "https://www.openpr.com/news/4523843/the-muslim-company-building-a-faith-driven-global",
-    "https://www.wikidata.org/wiki/Q139929737"
+    "https://www.wikidata.org/wiki/Q139929737",
+    "https://mpsouq.com/business/1278"
   ]
 },
     {"@context": "https://schema.org", "@type": "BreadcrumbList", "name": "Breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.themuslim.company/"}, {"@type": "ListItem", "position": 2, "name": "Founder \u2014 Shariful Islam", "item": "https://www.themuslim.company/founder"}]}, {"@context": "https://schema.org", "@type": "ProfilePage",

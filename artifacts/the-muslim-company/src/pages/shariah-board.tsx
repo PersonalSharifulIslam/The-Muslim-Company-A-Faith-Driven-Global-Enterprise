@@ -71,7 +71,7 @@ export default function ShariahBoardPage() {
         "@type": "BreadcrumbList", "name": "Breadcrumb", "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.themuslim.company/" },
           { "@type": "ListItem", "position": 2, "name": "Governance", "item": "https://www.themuslim.company/governance" },
-          { "@type": "ListItem", "position": 3, "name": "Our Shariah Board", "item": "https://www.themuslim.company/shariah-board" }
+          { "@type": "ListItem", "position": 3, "name": "Shariah Board", "item": "https://www.themuslim.company/shariah-board" }
         ]
       },
       {

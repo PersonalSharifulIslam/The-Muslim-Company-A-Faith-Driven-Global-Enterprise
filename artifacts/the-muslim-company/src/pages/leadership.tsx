@@ -127,7 +127,7 @@ export default function LeadershipPage() {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList", "name": "Breadcrumb", "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.themuslim.company/" },
-          { "@type": "ListItem", "position": 2, "name": "Board of Directors, Investors & Partners", "item": url }
+          { "@type": "ListItem", "position": 2, "name": "Leadership", "item": url }
         ]
       },
       {

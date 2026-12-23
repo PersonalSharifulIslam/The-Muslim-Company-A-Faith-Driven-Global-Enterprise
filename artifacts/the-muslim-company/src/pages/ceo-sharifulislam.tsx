@@ -286,7 +286,7 @@ const PROFILE_PAGE_SCHEMA = {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.themuslim.company/" },
-      { "@type": "ListItem", "position": 2, "name": "Founder & CEO", "item": "https://www.themuslim.company/ceo/Sharifulislam" }
+      { "@type": "ListItem", "position": 2, "name": "CEO", "item": "https://www.themuslim.company/ceo/Sharifulislam" }
     ]
   },
   "mainEntity": { "@type": "Person", "@id": "https://www.themuslim.company/ceo/Sharifulislam#person" }

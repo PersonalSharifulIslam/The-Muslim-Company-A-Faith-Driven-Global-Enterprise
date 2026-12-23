@@ -114,7 +114,7 @@ export default function AboutPage() {
 
     document.querySelectorAll('script[data-page-schema]').forEach(el => el.remove());
     [
-      { "@context": "https://schema.org", "@type": "BreadcrumbList", "name": "Breadcrumb", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.themuslim.company/" }, { "@type": "ListItem", "position": 2, "name": "About Us", "item": "https://www.themuslim.company/about" }] },
+      { "@context": "https://schema.org", "@type": "BreadcrumbList", "name": "Breadcrumb", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.themuslim.company/" }, { "@type": "ListItem", "position": 2, "name": "About", "item": "https://www.themuslim.company/about" }] },
       { "@context": "https://schema.org", "@type": "AboutPage", "name": "About Us — The Muslim Company", "description": desc, "url": "https://www.themuslim.company/about", "publisher": { "@type": "Organization", "name": "The Muslim Company", "url": "https://www.themuslim.company" }, "mainEntity": { "@id": "https://www.themuslim.company/#organization" } },
       {
         "@context": "https://schema.org", "@type": "Person",

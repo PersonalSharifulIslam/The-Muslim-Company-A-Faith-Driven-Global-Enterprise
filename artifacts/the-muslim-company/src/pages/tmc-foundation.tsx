@@ -72,7 +72,7 @@ export default function TMCFoundationPage() {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList", "name": "Breadcrumb", "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.themuslim.company/" },
-          { "@type": "ListItem", "position": 2, "name": "The Muslim Company Foundation", "item": "https://www.themuslim.company/the-muslim-company-foundation" }
+          { "@type": "ListItem", "position": 2, "name": "TMC Foundation", "item": "https://www.themuslim.company/the-muslim-company-foundation" }
         ]
       },
       {

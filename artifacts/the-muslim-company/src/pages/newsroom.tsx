@@ -102,7 +102,7 @@ export default function Newsroom({ params }: { params?: { category?: string } })
     document.querySelectorAll('script[data-page-schema]').forEach(el => el.remove());
     const breadcrumbItems = [
       {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.themuslim.company/"},
-      {"@type": "ListItem", "position": 2, "name": "Newsroom", "item": "https://www.themuslim.company/newsroom"},
+      {"@type": "ListItem", "position": 2, "name": "Newsroom & PR", "item": "https://www.themuslim.company/newsroom"},
     ];
     if (urlCategory) breadcrumbItems.push({"@type": "ListItem", "position": 3, "name": urlCategory, "item": canonicalUrl});
     [{"@context": "https://schema.org", "@type": "BreadcrumbList", "name": "Breadcrumb", "itemListElement": breadcrumbItems}, {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": urlCategory ? `The Muslim Company Newsroom — ${urlCategory}` : "The Muslim Company Newsroom", "description": description, "url": canonicalUrl, "publisher": {"@type": "Organization", "name": "The Muslim Company", "url": "https://www.themuslim.company"}}].forEach(schema => {

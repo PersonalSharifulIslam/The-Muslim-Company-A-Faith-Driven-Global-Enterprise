@@ -1,6 +1,7 @@
 // Shared SEO metadata + HTMLRewriter helper for the "section routes"
 import { isBotRequest } from "./bot-detect";
 import { tryServePrerendered } from "./serve-static-seo";
+import { injectBreadcrumbSchema } from "./breadcrumb-schema";
 
 export const SECTION_SEO: Record<string, { title: string; description: string }> = {
   "/our-story": {
@@ -69,7 +70,7 @@ export async function serveSectionSEO(context: any, routePath: string): Promise<
 
   if (isBotRequest(request)) {
     const prerendered = await tryServePrerendered(env, routePath);
-    if (prerendered) return prerendered;
+    if (prerendered) return injectBreadcrumbSchema(prerendered, routePath);
   }
 
   const res = await env.ASSETS.fetch(request);
@@ -80,16 +81,19 @@ export async function serveSectionSEO(context: any, routePath: string): Promise<
   try {
     const canonicalUrl = `https://www.themuslim.company${routePath}`;
 
-    return new HTMLRewriter()
-      .on("title", new SetInnerContent(meta.title))
-      .on('meta[name="description"]', new SetAttribute("content", meta.description))
-      .on('meta[property="og:title"]', new SetAttribute("content", meta.title))
-      .on('meta[property="og:description"]', new SetAttribute("content", meta.description))
-      .on('meta[property="og:url"]', new SetAttribute("content", canonicalUrl))
-      .on('meta[name="twitter:title"]', new SetAttribute("content", meta.title))
-      .on('meta[name="twitter:description"]', new SetAttribute("content", meta.description))
-      .on('link[rel="canonical"]', new SetAttribute("href", canonicalUrl))
-      .transform(res);
+    return injectBreadcrumbSchema(
+      new HTMLRewriter()
+        .on("title", new SetInnerContent(meta.title))
+        .on('meta[name="description"]', new SetAttribute("content", meta.description))
+        .on('meta[property="og:title"]', new SetAttribute("content", meta.title))
+        .on('meta[property="og:description"]', new SetAttribute("content", meta.description))
+        .on('meta[property="og:url"]', new SetAttribute("content", canonicalUrl))
+        .on('meta[name="twitter:title"]', new SetAttribute("content", meta.title))
+        .on('meta[name="twitter:description"]', new SetAttribute("content", meta.description))
+        .on('link[rel="canonical"]', new SetAttribute("href", canonicalUrl))
+        .transform(res),
+      routePath
+    );
   } catch (err) {
     // If anything goes wrong with the rewrite, fail safe: serve the
     // original page instead of crashing the whole route.

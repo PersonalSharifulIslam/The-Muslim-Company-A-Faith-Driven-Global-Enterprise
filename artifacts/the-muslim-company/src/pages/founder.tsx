@@ -35,17 +35,17 @@ function InlineQuote({ children, author }: { children: React.ReactNode; author?:
 export default function FounderPage() {
   const [isBot] = useState(isCrawlerUA);
   useEffect(() => {
-    document.title = "Founder & CEO — Shariful Islam — The Muslim Company";
+    document.title = "Shariful Islam — Founder - The Muslim Company";
     const _rob = document.querySelector('meta[name="robots"]');
     if (_rob) { _rob.setAttribute('content', 'index, follow'); } else { const _rl = document.createElement('meta'); _rl.name = 'robots'; _rl.content = 'index, follow'; document.head.appendChild(_rl); }
     const _md = document.querySelector('meta[name="description"]');
     if (_md) _md.setAttribute('content', "Shariful Islam is the Founder of The Muslim Company, a faith-driven business group headquartered in Dhaka, Bangladesh. He is a Bangladeshi engineer, ethical visionary and peace activist, and serves as Chairman, Managing Director and CEO of The Muslim Company and Editor of DOSSIER International. Born in Jamalpur, Bangladesh, he founded the company in January 2025 to build an ethical, Shariah-compliant global conglomerate rooted in Islamic principles and long-term civilizational impact.");
     const _ogt = document.querySelector('meta[property="og:title"]');
-    if (_ogt) _ogt.setAttribute('content', "Shariful Islam – Founder & CEO | The Muslim Company");
+    if (_ogt) _ogt.setAttribute('content', "Shariful Islam — Founder - The Muslim Company");
     const _ogd = document.querySelector('meta[property="og:description"]');
     if (_ogd) _ogd.setAttribute('content', "Shariful Islam is the Founder of The Muslim Company, a faith-driven business group headquartered in Dhaka, Bangladesh. He is a Bangladeshi engineer, ethical visionary and peace activist, and serves as Chairman, Managing Director and CEO of The Muslim Company and Editor of DOSSIER International.");
     const _twt_fix = document.querySelector('meta[name="twitter:title"]');
-    if (_twt_fix) _twt_fix.setAttribute('content', "Shariful Islam – Founder & CEO | The Muslim Company");
+    if (_twt_fix) _twt_fix.setAttribute('content', "Shariful Islam — Founder - The Muslim Company");
     const _twd_fix = document.querySelector('meta[name="twitter:description"]');
     if (_twd_fix) _twd_fix.setAttribute('content', "Shariful Islam is the Founder of The Muslim Company, a faith-driven business group headquartered in Dhaka, Bangladesh. He is a Bangladeshi engineer, ethical visionary and peace activist, and serves as Chairman, Managing Director and CEO of The Muslim Company and Editor of DOSSIER International.");
     const _ogi = document.querySelector('meta[property="og:image"]');

@@ -172,14 +172,6 @@ export default function FounderPage() {
                   </svg>
                   View on Google
                 </a>
-                <a
-                  href="https://profile.google/@personalsharifulislam"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 border border-secondary text-secondary hover:bg-secondary hover:text-primary font-sans text-xs font-bold uppercase tracking-widest h-12 px-8 transition-colors mt-3"
-                >
-                  Google Profile
-                </a>
                 <Link href="/ceo/Sharifulislam"
                   className="inline-flex items-center gap-2 border border-secondary text-secondary hover:bg-secondary hover:text-primary font-sans text-xs font-bold uppercase tracking-widest h-12 px-8 transition-colors mt-3"
                 >
